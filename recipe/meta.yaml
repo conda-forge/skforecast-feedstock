@@ -1,5 +1,5 @@
 {% set name = "skforecast" %}
-{% set version = "0.27.0" %}
+{% set version = "0.28.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/skforecast-{{ version }}.tar.gz
-  sha256: a755c4a6b8b5dba27f22f5d281a65f6016ab29af65f861bed4bbe439a6d3a0dc
+  sha256: eb2ebf37ab4eb4fa51c03ff5f0415a4d493ae1bf262b77548887f33767877d3c
 
 build:
   noarch: python
@@ -23,14 +23,14 @@ requirements:
     - pip
   run:
     - python >={{ python_min }}
-    - numpy >=1.26.1
-    - pandas >=2.2,<3.0
+    - numpy >=2.0
+    - pandas >=2.3,<4.0
     - tqdm >=4.66
     - scikit-learn >=1.6
-    - scipy >=1.12
+    - scipy >=1.13
     - optuna >=4.0
     - joblib >=1.3
-    - numba >=0.59
+    - numba >=0.60
     - rich >=13.9
 
 test:
